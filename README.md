@@ -109,8 +109,32 @@ class Ameni:
   <tr>
     <td colspan="2" valign="top">
       <h3>🗄️ Text-to-SQL · Encoder–Decoder from scratch</h3>
-      <img src="https://img.shields.io/badge/Seq2Seq%20%2B%20Attention-9D4EDD?style=flat-square"/> <img src="https://img.shields.io/badge/Exact%20match-25%25%20%E2%86%92%2045%25-2CB67D?style=flat-square"/> <img src="https://img.shields.io/badge/Trained%20from%20scratch-no%20pretrained%20model-7F5AF0?style=flat-square"/>
+      <img src="https://img.shields.io/badge/Seq2Seq%20%2B%20Attention-9D4EDD?style=flat-square"/> <img src="https://img.shields.io/badge/Exact%20match-25%25%20%E2%86%92%2045%25-2CB67D?style=flat-square"/> <img src="https://img.shields.io/badge/Trained%20from%20scratch-no%20pretrained%20model-7F5AF0?style=flat-square"/> <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
       <p>Turns a question in plain English into the SQL query that answers it. Three encoder–decoder architectures built and trained <b>from scratch in PyTorch</b> on 75K examples: an LSTM baseline, an LSTM with <b>Bahdanau attention</b> and a <b>Transformer</b>, evaluated with exact match, BLEU, perplexity and SQL validity.</p>
+      <p align="center"><img src="assets/text2sql-showcase.svg" width="100%" alt="Animated demo: the encoder reads the question and the schema, attention picks the words to copy, and the decoder writes the SQL query token by token"/></p>
+      <details>
+      <summary><b>⚙️ How it works</b></summary>
+      <br/>
+
+1. **Data**: 78K question / schema / query triples (WikiSQL + Spider), filtered to single-table queries, split 80/10/10.
+2. **Preprocessing**: regex tokenizer, table names normalised to `the_table`, source = `question <SEP> schema`, vocabularies built on the training set only.
+3. **Encoder**: embedding 256 → LSTM 512 reads the source into hidden states h₁…hₙ.
+4. **Attention**: at every step the decoder weighs all hᵢ and builds a context vector, so it can look back at the exact word to copy.
+5. **Decoder**: generates the query token by token until `<EOS>`, with greedy decoding or beam search (k = 5).
+6. **Evaluation**: exact match, token accuracy, BLEU, perplexity, and SQL validity checked by running every query in SQLite.
+
+</details>
+      <details>
+      <summary><b>📊 Results</b></summary>
+      <br/>
+
+| Model | Exact match | Token accuracy | BLEU | Valid SQL | Training |
+|---|:---:|:---:|:---:|:---:|:---:|
+| LSTM baseline | 25.4% | 80.1% | 71.5 | 75.0% | 26 min |
+| **LSTM + attention** | **45.1%** | **86.3%** | **83.5** | **81.3%** | 51 min |
+| Transformer | 26.7% | 74.2% | 68.0 | 75.6% | **15 min** |
+
+</details>
       <details>
       <summary><b>💡 What I learned</b></summary>
       <br/>
@@ -122,6 +146,11 @@ class Ameni:
 - **A fair comparison needs discipline.** Same data, same seed and same batch order for every model.
 
 </details>
+      <details>
+      <summary><b>🎬 Full walkthrough (14 steps, 80 s)</b></summary>
+      <br/>
+      <p align="center"><img src="assets/text2sql-walkthrough.gif" width="100%" alt="Step-by-step animated walkthrough of the Text-to-SQL project"/></p>
+      </details>
       <code>PyTorch</code> <code>LSTM</code> <code>Attention</code> <code>Transformer</code> <code>NLTK BLEU</code> <code>SQLite</code>
     </td>
   </tr>
