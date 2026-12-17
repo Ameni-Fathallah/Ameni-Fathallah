@@ -38,30 +38,42 @@
 <tr>
 <td width="55%" valign="top">
 
-I'm a Master's student in **Artificial Intelligence, Data & Agentic** at **Université Paris Dauphine-PSL**.
+I'm currently studying **Artificial Intelligence, Data & Agentic** at **Université Paris Dauphine-PSL**.
 
-I started out shipping full-stack web products, and that's still how I think about AI: **a model is only useful once people can actually use it, and only trustworthy if its data is.**
+I started my journey in software development, building full-stack applications, and gradually became more interested in what AI can bring to real-world products.
 
-Today I focus on **RAG, LLM agents and NLP**, on a solid base of classical machine learning, and I care about the unglamorous part too: **data quality, provenance and evaluation.**
+I'm particularly interested in **LLMs, RAG, AI agents and NLP**, while continuing to build on my machine learning and data science background.
+
+I enjoy working on projects that bring together data, AI and software engineering to create useful, reliable solutions.
 
 </td>
 <td width="45%" valign="top">
 
 ```python
 class Ameni:
-    school   = "Paris Dauphine-PSL"
-    degree   = "M2 AI, Data & Agentic"
-    focus    = ["LLMs", "RAG", "AI Agents", "NLP",
-                "Deep Learning", "Data Quality"]
-    also     = ["Next.js", "FastAPI", "Cloud"]
-    speaks   = ["French", "English", "Spanish"]
-    looking  = "6-month internship, Feb 2027"
+    school = "Paris Dauphine-PSL"
+    degree = "M2 AI, Data & Agentic"
+
+    interests = [
+        "LLMs", "RAG", "AI Agents",
+        "NLP", "Machine Learning"
+    ]
+
+    background = [
+        "Data Science",
+        "Full-Stack Development",
+        "Cloud & AI"
+    ]
+
+    languages = [
+        "French", "English", "Spanish"
+    ]
+
+    looking_for = "6-month internship, March 2027"
 
     def say_hi(self):
-        return "Let's build something smart!"
-```
-
-</td>
+        return "Always curious, always learning!"
+```</td>
 </tr>
 </table>
 
