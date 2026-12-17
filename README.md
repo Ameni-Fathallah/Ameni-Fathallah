@@ -1,6 +1,6 @@
 <!-- ===================== HEADER ===================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:7F5AF0,50:9D4EDD,100:2CB67D&height=230&section=header&text=Ameni%20Fathallah&fontSize=60&fontColor=ffffff&fontAlignY=36&desc=AI%20Engineer%20%E2%80%A2%20LLMs%20%E2%80%A2%20RAG%20%E2%80%A2%20Data%20Quality&descSize=18&descAlignY=58&animation=fadeIn" alt="Ameni Fathallah"/>
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:7F5AF0,50:9D4EDD,100:2CB67D&height=230&section=header&text=Ameni%20Fathallah&fontSize=60&fontColor=ffffff&fontAlignY=36&desc=AI%20Engineer%20%E2%80%A2%20LLMs%20%E2%80%A2%20RAG%20%E2%80%A2%20AI%20Agents&descSize=18&descAlignY=58&animation=fadeIn" alt="Ameni Fathallah"/>
 </p>
 
 <p align="center">
@@ -69,11 +69,13 @@ class Ameni:
         "French", "English", "Spanish"
     ]
 
-    looking_for = "6-month internship, March 2027"
+    looking_for = "6-month internship, Feb 2027"
 
     def say_hi(self):
         return "Always curious, always learning!"
-```</td>
+```
+
+</td>
 </tr>
 </table>
 
