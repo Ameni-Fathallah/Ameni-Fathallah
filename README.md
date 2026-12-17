@@ -44,10 +44,6 @@ I started out shipping full-stack web products, and that's still how I think abo
 
 Today I focus on **RAG, LLM agents and NLP**, on a solid base of classical machine learning, and I care about the unglamorous part too: **data quality, provenance and evaluation.**
 
-- 🔭 Working on: **data-quality pipelines** and **agentic RAG**
-- 🌱 Learning: LLM evaluation, agent benchmarks, MLOps
-- 🎯 Looking for: a **6-month AI / Data Science internship** from **Feb 2027**
-
 </td>
 <td width="45%" valign="top">
 
