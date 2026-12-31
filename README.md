@@ -165,6 +165,15 @@ class Ameni:
     </td>
   </tr>
   <tr>
+    <td colspan="2" valign="top">
+      <h3>📦 Delivery Optimization · parcel delay forecasting + 3D platform</h3>
+      <img src="https://img.shields.io/badge/Convex%20optimization-9D4EDD?style=flat-square"/> <img src="https://img.shields.io/badge/MAE%20(days)-6.14%20%E2%86%92%204.74-2CB67D?style=flat-square"/> <img src="https://img.shields.io/badge/Real%20orders-95K-7F5AF0?style=flat-square"/> <a href="https://ameni-fathallah.github.io/optimisation-livraison-colis/"><img src="https://img.shields.io/badge/Live%20demo-3D%20platform-D14836?style=flat-square"/></a>
+      <p>When will the parcel arrive? A regression model predicts delivery times on <b>95K real Brazilian e-commerce orders</b> (Olist) by minimizing a regularized squared error. <b>Gradient descent, Armijo, Nesterov, SGD, mini-batch and Adam</b> are implemented in NumPy and compared: Nesterov reaches a 10⁻⁸ gap in 36 iterations, against 167 for plain gradient descent. The same approach is then applied to delivery routes, with <b>41% fewer km in simulation</b> than a nearest-neighbour rule. An interactive <b>3D platform</b> shows the results.</p>
+      <p><a href="https://ameni-fathallah.github.io/optimisation-livraison-colis/"><b>🌍 Open the 3D platform</b></a> · <a href="https://github.com/Ameni-Fathallah/optimisation-livraison-colis"><b>📂 Code, report and video</b></a></p>
+      <code>Python</code> <code>NumPy</code> <code>Pandas</code> <code>SciPy</code> <code>Scikit-learn</code> <code>Matplotlib</code> <code>Three.js</code>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>🔎 TalentLens</h3>
       <img src="https://img.shields.io/badge/Agentic%20RAG-9D4EDD?style=flat-square"/> <img src="https://img.shields.io/badge/Hit@8-84%25%20%E2%86%92%2097%25-2CB67D?style=flat-square"/>
